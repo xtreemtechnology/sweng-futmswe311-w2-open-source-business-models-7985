@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest an improvement to the campus transit platform.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include passenger data, credentials, or sensitive real-time location information."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Describe the user need or problem this feature would address.
+      placeholder: As a ..., I need ..., because ...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain how you think the feature could work.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any alternatives or workarounds you have considered.
+    validations:
+      required: false
+  - type: checkboxes
+    id: considerations
+    attributes:
+      label: Impact considerations
+      options:
+        - label: I have considered accessibility and intermittent connectivity.
+          required: false
+        - label: I have considered privacy and the minimum data needed.
+          required: false
